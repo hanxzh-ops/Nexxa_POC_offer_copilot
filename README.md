@@ -25,8 +25,8 @@ pip install -r requirements.txt
 cp .env.example .env               # fill in COHERE_API_KEY (or GROQ_API_KEY)
 ```
 
-Drop the exercise's fixture files into `data/` (see `data/README.md` for the
-exact expected filenames).
+`data/` includes the exercise's fixture files (`historical_properties_aug.csv`,
+`test_properties_aug.json`) as provided.
 
 ## Run it
 

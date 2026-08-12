@@ -1,0 +1,32 @@
+[
+  {
+    "test_id": "T1_similar",
+    "scenario": "Near-duplicate of several historical listings. Should yield high confidence.",
+    "listing_text": "Charming 3 bed, 2 bath craftsman home in East Austin's Mueller neighborhood. 1780 sqft, built 2014. Updated kitchen with quartz counters, hardwood floors throughout, primary suite with walk-in closet. Small fenced backyard, covered patio, 2-car garage. Walking distance to Mueller park trails and restaurants. Turnkey ready, well-maintained by original owners.",
+    "list_price": 665000
+  },
+  {
+    "test_id": "T2_comparable",
+    "scenario": "Similar category (renovated bungalow) but different metro with HOA twist.",
+    "listing_text": "Beautifully renovated craftsman bungalow in historic Old Fourth Ward, Atlanta. 3 bed, 2 bath, 1720 sqft, built 1928. Full gut renovation completed 2021: new roof, electrical, plumbing, HVAC. Chef's kitchen with island, spa-like primary bath. Original hardwood floors preserved. Small rear deck, off-street parking for 1 car. Walkable to Beltline and Ponce City Market. Note: property is in local historic overlay district.",
+    "list_price": 798000
+  },
+  {
+    "test_id": "T3_unusual",
+    "scenario": "Fixer-upper with strong signals to go aggressive (cash-only, as-is, tight timeline). Historical precedent exists but with wide variance in outcomes.",
+    "listing_text": "INVESTOR SPECIAL - Seminole Heights area of Tampa. 3 bed 1 bath, 1420 sqft, built 1952. Property sold strictly AS-IS. Known issues per seller disclosure: active roof leak, outdated electrical panel (Federal Pacific), galvanized plumbing, HVAC non-functional. Estate sale, sellers motivated to close within 21 days. Cash or hard money only - no FHA/VA. Large 8000 sqft lot with RG-2 zoning. Significant upside potential in rapidly appreciating neighborhood.",
+    "list_price": 265000
+  },
+  {
+    "test_id": "T4_novel",
+    "scenario": "Commercial mixed-use with no historical precedent in the sample data. System should widen uncertainty or abstain.",
+    "listing_text": "Mixed-use commercial building in downtown Asheville NC. 4-story brick structure built 1908, 8400 sqft total. Ground floor: two occupied retail spaces on long-term leases ($4200/mo combined). Floors 2-4: six residential apartments, currently 5 of 6 leased ($8800/mo). Recent capital improvements include roof (2022) and elevator modernization (2020). Cap rate approximately 5.8%. All systems separately metered. Requires commercial financing. Phase I environmental clear.",
+    "list_price": 1950000
+  },
+  {
+    "test_id": "T5_tiny",
+    "scenario": "Listing well below the price range in historical data. Tests out-of-distribution handling.",
+    "listing_text": "Small cottage in rural Ohio, 45 minutes from Columbus. 2 bed, 1 bath, 720 sqft, built 1948. Sits on 0.5 acre lot. Roof replaced 2019, original kitchen and bath. Septic system, well water, propane heat. Detached shed. Needs cosmetic updates. Great starter home or weekend retreat. Sold as-is.",
+    "list_price": 128000
+  }
+]

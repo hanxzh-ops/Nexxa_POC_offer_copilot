@@ -7,9 +7,9 @@ running the tool end to end (`python offer_copilot.py --provider mock`),
 not by a unit test.
 
 `data/historical_properties_aug.csv` and `data/test_properties_aug.json` are
-the exercise's own fixture files and are not included in this repo -- drop
-your copies in `data/` (same filenames) to run the full suite. These tests
-skip cleanly if they are not present, so `pytest` stays green either way.
+the exercise's own fixture files, included as provided. The CSV-dependent
+tests below still skip cleanly if that file is ever moved or missing, so
+`pytest` stays green either way.
 """
 
 import sys
