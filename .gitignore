@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Exercise fixture data -- not ours to redistribute, drop your own copies here.
+data/*.csv
+data/*.json

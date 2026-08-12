@@ -1,0 +1,10 @@
+# Exact versions used for the measured results in README.md (2026-08-12).
+# Install with: pip install -r requirements.lock.txt
+cohere==7.0.8
+google-genai==2.17.0
+groq==1.6.0
+openai==3.0.0
+pydantic==2.13.4
+pytest==9.1.1
+python-dotenv==1.2.2
+rich==15.0.0

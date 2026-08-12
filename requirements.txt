@@ -1,0 +1,18 @@
+# Requires Python 3.10+ (the pydantic models use `X | None` annotations).
+#
+# Lower bounds only, so a fresh Mac/Windows machine installs current wheels.
+# The exact versions this was built and measured against are in
+# requirements.lock.txt -- use that if you want a byte-identical environment.
+
+cohere>=7.0
+pydantic>=2.9
+python-dotenv>=1.0
+rich>=13.7
+
+# Fallback providers. Keep them installed: switching provider mid-demo is only
+# a one-flag move if the SDK is already there.
+groq>=1.0
+google-genai>=1.0
+openai>=1.60
+
+pytest>=8.0
